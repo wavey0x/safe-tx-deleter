@@ -1,0 +1,3 @@
+{
+  "redirects": [{ "source": "/(.*)", "destination": "https://safe-sync.wavey.info/", "permanent": false }]
+}
